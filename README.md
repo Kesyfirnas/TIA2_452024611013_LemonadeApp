@@ -1,5 +1,8 @@
+Tugas 3
+TIA2
+Pemrograman Perangkat Bergerak
+452024611013
 Lemonade app
-==================================
 
 Introduction
 ------------
